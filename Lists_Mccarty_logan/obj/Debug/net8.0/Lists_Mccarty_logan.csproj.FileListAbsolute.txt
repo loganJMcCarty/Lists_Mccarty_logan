@@ -1,0 +1,14 @@
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\bin\Debug\net8.0\Lists_Mccarty_logan.exe
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\bin\Debug\net8.0\Lists_Mccarty_logan.deps.json
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\bin\Debug\net8.0\Lists_Mccarty_logan.runtimeconfig.json
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\bin\Debug\net8.0\Lists_Mccarty_logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\bin\Debug\net8.0\Lists_Mccarty_logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\Lists_Mccarty_logan.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\Lists_Mccarty_logan.AssemblyInfoInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\Lists_Mccarty_logan.AssemblyInfo.cs
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\Lists_Mccarty_logan.csproj.CoreCompileInputs.cache
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\Lists_Mccarty_logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\refint\Lists_Mccarty_logan.dll
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\Lists_Mccarty_logan.pdb
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\Lists_Mccarty_logan.genruntimeconfig.cache
+C:\Users\LOGANMCCARTY\source\repos\Lists_Mccarty_logan\Lists_Mccarty_logan\obj\Debug\net8.0\ref\Lists_Mccarty_logan.dll
